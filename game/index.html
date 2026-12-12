@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>The Inkbound Atlas — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="app"></div>
+<!-- Classic scripts in dependency order (not ES modules) so the game also
+     runs straight from file:// with no server and no network. -->
+<script src="src/seeded-rng.js"></script>
+<script src="src/card-library.js"></script>
+<script src="src/enemy-library.js"></script>
+<script src="src/map-gen.js"></script>
+<script src="src/run-state.js"></script>
+<script src="src/combat-rules.js"></script>
+<script src="src/render-screens.js"></script>
+<script src="src/boot-game.js"></script>
+</body>
+</html>
